@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #12100e;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: "Cinzel", Georgia, "Times New Roman", serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth fade-in/out for transient HUD banners */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 8px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Film vignette & Dead Eye / Eagle Eye overlays use pure CSS composited opacity */
+.vignette-overlay {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 52%,
+    rgba(14, 10, 7, 0.58) 100%
+  );
+}
+
+.deadeye-overlay {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(180, 120, 48, 0.08) 0%,
+    rgba(125, 38, 20, 0.42) 72%,
+    rgba(30, 8, 5, 0.82) 100%
+  );
+}
+
+.eagleeye-overlay {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(20, 42, 54, 0.14) 0%,
+    rgba(12, 24, 34, 0.58) 100%
+  );
+}
+
+.rain-streak-tint {
+  background: linear-gradient(
+    180deg,
+    rgba(28, 44, 58, 0.22) 0%,
+    transparent 40%,
+    rgba(18, 28, 36, 0.18) 100%
+  );
+}
+
+.damage-flash {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 45%,
+    rgba(165, 32, 24, 0.55) 100%
+  );
+}
+
+button:focus-visible {
+  outline: 2px solid #d4963a;
+  outline-offset: 2px;
+}

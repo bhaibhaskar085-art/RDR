@@ -1,0 +1,6 @@
+{
+  "name": "Dharma & Bushido",
+  "description": "An Indo-Japanese open-world 3D action-adventure spanning Rajasthan sandstone forts, Varanasi river ghats, Western Ghats jungles, feudal Kyoto, Arashiyama bamboo groves, and Mount Fuji.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
